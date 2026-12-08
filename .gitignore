@@ -28,3 +28,7 @@ Genshin Emotes/
 AutoCreateContentForWeb/__pycache__/
 AutoCreateMotivationalQuotes/__pycache__/
 AutoSocialMediaPost/__pycache__/
+# Python bytecode (never commit, can contain secrets from config.py)
+**/__pycache__/
+*.py[cod]
+.env
